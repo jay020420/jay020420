@@ -15,10 +15,6 @@
 
 ---
 
-## 📊 GitHub Overview
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=jay020420&theme=flat)
-
 </div>
 
 ---
