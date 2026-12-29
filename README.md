@@ -13,8 +13,6 @@
 💡 I love building clean, scalable, and user-centric applications.  
 🌱 Always learning and exploring new technologies.
 
----
-
 </div>
 
 ---
